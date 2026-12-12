@@ -1,0 +1,5 @@
+Etapy wdrożenia:
+1. Przygotowanie infrastruktury infomatycznej i algorytmów bazujących na AI (sztucznej inteligencji) - do maja 2027 r.
+2. Testy apliakcji - do 30.06.2027r.
+3. Nabór i przeszkolenie grupy kardiologów - do 31.10.2027r.
+4. Kwalifikacja Pacjentów i srtart programu - 1.11.2027r.

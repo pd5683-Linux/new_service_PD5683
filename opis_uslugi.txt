@@ -1,0 +1,8 @@
+Nazwa usługi: Tele-stymulator serca
+
+Opis usługi: Tesle-stymulator serca umożliwia zdalna kontrolę i analizę stymulatora wszczepionego w serce pacjenta.
+Grupa lekarzy sprawująca opiekę na daną grupą Pacjentów może kontrolować zaburzenia pracy serca, sprawdzać stan baterii, historię arytmii. Dzięki temu można reagować na stan pogorszenia zdoriwa lub stan zagrożenia życia.
+Dodatkowo funkcja AI (sztucznej inteligencji) może powiadomić służby ratunkowe w przypadku zaburzeń zagrażających życiu Pacjenta.
+
+Cele: poprawa opieki kardiologicznej dla Pacjentów z wszepionym stymulatorem serca.
+
