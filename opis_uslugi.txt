@@ -6,3 +6,9 @@ Dodatkowo funkcja AI (sztucznej inteligencji) może powiadomić służby ratunko
 
 Cele: poprawa opieki kardiologicznej dla Pacjentów z wszepionym stymulatorem serca.
 
+Korzyści dla Pacjnetów:
+- Wyższa jakość opieki kardiologicznej.
+- Wyższy poziom bezpieczeńśtwa w sytuacji zagrożenia życia.
+- Szybsza reakcja na niepokojące zmiany stanu zdrowia serca.
+- Możłiwość analizy pracy serca w dłuższym przedziale czasowym.
+
