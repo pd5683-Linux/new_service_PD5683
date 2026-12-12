@@ -1,0 +1,4 @@
+Ankieta dla Pacjentów:
+1. Czy korzystała Pan/i z jakiś formy opieki medycznej bazującej na telemedycynie? (tak/nie)
+2. Jak często chodzi Pan/i na wizyty lekarskie do kardiologa?
+3. Czy doświadcza Pan/i problemu z dostępnością wizyt lekarskich u kardiologa? (tak/nie)
