@@ -1,0 +1,4 @@
+Potencjalne ryzyka:
+1. Brak stabilnego łącza internetowego.
+2. Złudne poczucie braku konieczności stacjonarnych wizyt lekarskich.
+3. Ryzyko utraty danych osobowych.
